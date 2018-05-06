@@ -1,7 +1,7 @@
 # Learning Hub wiki!
 Project or repository has a collection of notes, basic applications, snippets and useful resources on numerous topics.
 
-## Link to Technologies -
+## Technologies -
 * HTML5
 * CSS3
 * Javascript
