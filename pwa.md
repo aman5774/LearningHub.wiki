@@ -38,7 +38,7 @@ It’s a hot topic right now because it’s support is increasing in multiple pl
 ### Want to learn about PWAs, use the link to Google developers site -
 https://developers.google.com/web/progressive-web-apps/
 
-### A sample app developed by me hosted at -
-### For source code refer my GitHub repository - 
+### A sample app developed by me hosted at - https://todolist-ab.firebaseapp.com
+### For source code refer GitHub repository - https://github.com/aman5774/todolist-pwa
 
 Sources - Wikipedia, Google developers website.
